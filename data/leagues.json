@@ -1,0 +1,254 @@
+[
+    {
+        "league_id": "EPL",
+        "name": "Premier League",
+        "country": "England",
+        "confederation": "UEFA",
+        "teams_count": 20,
+        "current_champion": "Arsenal FC",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/en/f/f2/Premier_League_Logo.svg"
+    },
+    {
+        "league_id": "LALIGA",
+        "name": "La Liga",
+        "country": "Spain",
+        "confederation": "UEFA",
+        "teams_count": 20,
+        "current_champion": "FC Barcelona",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/LaLiga_EA_Sports_2023_Vertical_Logo.svg"
+    },
+    {
+        "league_id": "SERIEA",
+        "name": "Serie A",
+        "country": "Italy",
+        "confederation": "UEFA",
+        "teams_count": 20,
+        "current_champion": "Inter Milan",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Serie_A_logo_2022.svg"
+    },
+    {
+        "league_id": "BUNDESLIGA",
+        "name": "Bundesliga",
+        "country": "Germany",
+        "confederation": "UEFA",
+        "teams_count": 18,
+        "current_champion": "FC Bayern Munich",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/ka/d/df/Bundesliga_logo_%282017%29.svg"
+    },
+    {
+        "league_id": "LIGUE1",
+        "name": "Ligue 1",
+        "country": "France",
+        "confederation": "UEFA",
+        "teams_count": 18,
+        "current_champion": "Paris Saint-Germain FC",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Logo_Ligue_1_McDonald%27s_2024.svg"
+    },
+    {
+        "league_id": "MLS",
+        "name": "Major League Soccer",
+        "country": "United States",
+        "confederation": "CONCACAF",
+        "teams_count": 29,
+        "current_champion": "Columbus Crew",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Major_League_Soccer_logo.svg"
+    },
+    {
+        "league_id": "EREDIVISIE",
+        "name": "Eredivisie",
+        "country": "Netherlands",
+        "confederation": "UEFA",
+        "teams_count": 18,
+        "current_champion": "PSV Eindhoven",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Eredivisie_nieuw_logo_2017-.svg"
+    },
+    {
+        "league_id": "PRIMEIRALIGA",
+        "name": "Primeira Liga",
+        "country": "Portugal",
+        "confederation": "UEFA",
+        "teams_count": 18,
+        "current_champion": "Sporting CP",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Liga_Portugal_Betclic_logo.svg"
+    },
+    {
+        "league_id": "SPL",
+        "name": "Saudi Pro League",
+        "country": "Saudi Arabia",
+        "confederation": "AFC",
+        "teams_count": 18,
+        "current_champion": "Al-Hilal SFC",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/en/7/75/Roshn_Saudi_League_Logo.svg"
+    },
+    {
+        "league_id": "BRASILEIRAO",
+        "name": "Campeonato Brasileiro Série A",
+        "country": "Brazil",
+        "confederation": "CONMEBOL",
+        "teams_count": 20,
+        "current_champion": "SE Palmeiras",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Campeonato_Brasileiro_S%C3%A9rie_A_logo_%282024%29.svg"
+    },
+    {
+        "league_id": "SUPERLIG",
+        "name": "Süper Lig",
+        "country": "Turkey",
+        "confederation": "UEFA",
+        "teams_count": 19,
+        "current_champion": "Galatasaray SK",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0f/Turkish_S%C3%BCper_Lig_logo_%282024%29.svg/1920px-Turkish_S%C3%BCper_Lig_logo_%282024%29.svg.png?_=20260522094405"
+    },
+    {
+        "league_id": "ARG_PD",
+        "name": "Primera División",
+        "country": "Argentina",
+        "confederation": "CONMEBOL",
+        "teams_count": 28,
+        "current_champion": "CA River Plate",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_de_la_Liga_Profesional_de_F%C3%BAtbol_de_Argentina.svg"
+    },
+    {
+        "league_id": "LIGAMX",
+        "name": "Liga MX",
+        "country": "Mexico",
+        "confederation": "CONCACAF",
+        "teams_count": 18,
+        "current_champion": "Club América",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/ru/2/22/Liga_MX_logo.svg"
+    },
+    {
+        "league_id": "SCOT_PREM",
+        "name": "Scottish Premiership",
+        "country": "Scotland",
+        "confederation": "UEFA",
+        "teams_count": 12,
+        "current_champion": "Celtic FC",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/en/e/ea/Scottish_Premiership_logo.svg"
+    },
+    {
+        "league_id": "CHAMPIONSHIP",
+        "name": "EFL Championship",
+        "country": "England",
+        "confederation": "UEFA",
+        "teams_count": 24,
+        "current_champion": "Leicester City FC",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/en/0/0f/EFL_Championship_Logo.svg"
+    },
+    {
+        "league_id": "J1LEAGUE",
+        "name": "J1 League",
+        "country": "Japan",
+        "confederation": "AFC",
+        "teams_count": 20,
+        "current_champion": "Vissel Kobe",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/J.League.svg"
+    },
+    {
+        "league_id": "EG_PREM",
+        "name": "Egyptian Premier League",
+        "country": "Egypt",
+        "confederation": "CAF",
+        "teams_count": 18,
+        "current_champion": "Al Ahly SC",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Egyptian_Premier_League_logo_2023.png"
+    },
+    {
+        "league_id": "BEL_PRO",
+        "name": "Belgian Pro League",
+        "country": "Belgium",
+        "confederation": "UEFA",
+        "teams_count": 16,
+        "current_champion": "Club Brugge KV",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Belgian_Pro_League_logo_%282020%2C_horizontal%29.svg"
+    },
+    {
+        "league_id": "SWISS_SL",
+        "name": "Swiss Super League",
+        "country": "Switzerland",
+        "confederation": "UEFA",
+        "teams_count": 12,
+        "current_champion": "BSC Young Boys",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/en/a/ae/Swiss_Super_League_logo_%282025%29.svg"
+    },
+    {
+        "league_id": "AUSTRIAN_BL",
+        "name": "Austrian Bundesliga",
+        "country": "Austria",
+        "confederation": "UEFA",
+        "teams_count": 12,
+        "current_champion": "SK Sturm Graz",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/en/2/29/Admiral_Bundesliga.svg"
+    },
+    {
+        "league_id": "DANISH_SL",
+        "name": "Danish Superliga",
+        "country": "Denmark",
+        "confederation": "UEFA",
+        "teams_count": 12,
+        "current_champion": "FC Midtjylland",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Superliga_2010.svg"
+    },
+    {
+        "league_id": "GREEK_SL",
+        "name": "Super League Greece",
+        "country": "Greece",
+        "confederation": "UEFA",
+        "teams_count": 14,
+        "current_champion": "PAOK FC",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/en/5/54/Super_League_Greece_logo.svg"
+    },
+    {
+        "league_id": "UKRAINIAN_PL",
+        "name": "Ukrainian Premier League",
+        "country": "Ukraine",
+        "confederation": "UEFA",
+        "teams_count": 16,
+        "current_champion": "FC Shakhtar Donetsk",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Ukrainian_Premier_League_Logo_UK.svg/500px-Ukrainian_Premier_League_Logo_UK.svg.png"
+    },
+    {
+        "league_id": "CROATIAN_HNL",
+        "name": "Croatian First Football League",
+        "country": "Croatia",
+        "confederation": "UEFA",
+        "teams_count": 10,
+        "current_champion": "GNK Dinamo Zagreb",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ukrainian_Premier_League_Logo_UK.svg"
+    },
+    {
+        "league_id": "CZECH_FL",
+        "name": "Czech First League",
+        "country": "Czechia",
+        "confederation": "UEFA",
+        "teams_count": 16,
+        "current_champion": "AC Sparta Prague",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/1._%C4%8Desk%C3%A1_fotbalov%C3%A1_liga_logo_%282024%29.jpg"
+    },
+    {
+        "league_id": "POLISH_EK",
+        "name": "Ekstraklasa",
+        "country": "Poland",
+        "confederation": "UEFA",
+        "teams_count": 18,
+        "current_champion": "Jagiellonia Białystok",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/5/51/PKO_ESA_t%C4%85o_tonalne_rgb.svg/960px-PKO_ESA_t%C4%85o_tonalne_rgb.svg.png"
+    },
+    {
+        "league_id": "GEORGIAN_EL",
+        "name": "Erovnuli Liga",
+        "country": "Georgia",
+        "confederation": "UEFA",
+        "teams_count": 10,
+        "current_champion": "Iberia 1999",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/ka/thumb/d/d9/%E1%83%94%E1%83%A0%E1%83%9D%E1%83%95%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9A%E1%83%98%E1%83%92%E1%83%98%E1%83%A1_%E1%83%9A%E1%83%9D%E1%83%92%E1%83%9D.svg/1280px-%E1%83%94%E1%83%A0%E1%83%9D%E1%83%95%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9A%E1%83%98%E1%83%92%E1%83%98%E1%83%A1_%E1%83%9A%E1%83%9D%E1%83%92%E1%83%9D.svg.png?_=20170320194910"
+    },
+    {
+        "league_id": "RPL",
+        "name": "Russian Premier League",
+        "country": "Russia",
+        "confederation": "UEFA",
+        "teams_count": 16,
+        "current_champion": "FC Zenit Saint Petersburg",
+        "logo_url": "https://upload.wikimedia.org/wikipedia/ru/thumb/0/0f/Mir_Russian_Premier_League_Logo.svg/1920px-Mir_Russian_Premier_League_Logo.svg.png?_=20220710070742"
+    }
+]

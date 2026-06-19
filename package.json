@@ -1,0 +1,12 @@
+{
+  "name": "goa-100-level-project",
+  "version": "1.0.0",
+  "description": "GOA 100 Level",
+  "license": "ISC",
+  "author": "Gega Pirtskhelava",
+  "type": "module",
+  "main": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

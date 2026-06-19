@@ -1,0 +1,522 @@
+[
+    {
+        "player_id": "LY15",
+        "name": "Lamine Yamal",
+        "nationality": "Spain",
+        "current_club": "FC Barcelona",
+        "position": "Right Winger",
+        "birth_year": 2007,
+        "preferred_foot": "Left",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Lamine_Yamal_in_2025.jpg/960px-Lamine_Yamal_in_2025.jpg"
+    },
+    {
+        "player_id": "P8",
+        "name": "Pedri",
+        "nationality": "Spain",
+        "current_club": "FC Barcelona",
+        "position": "Central Midfielder",
+        "birth_year": 2002,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Pedri.jpg"
+    },
+    {
+        "player_id": "VJ7",
+        "name": "Vinícius Júnior",
+        "nationality": "Brazil",
+        "current_club": "Real Madrid CF",
+        "position": "Left Winger",
+        "birth_year": 2000,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/2023_05_06_Final_de_la_Copa_del_Rey_-_52879242230_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "JB5",
+        "name": "Jude Bellingham",
+        "nationality": "England",
+        "current_club": "Real Madrid CF",
+        "position": "Attacking Midfielder",
+        "birth_year": 2003,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jude_Bellingham_-_240422_190551-2_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "KM9",
+        "name": "Kylian Mbappé",
+        "nationality": "France",
+        "current_club": "Real Madrid CF",
+        "position": "Forward",
+        "birth_year": 1998,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Picture_with_Mbapp%C3%A9_%28cropped_and_rotated%29.jpg"
+    },
+    {
+        "player_id": "EH9",
+        "name": "Erling Haaland",
+        "nationality": "Norway",
+        "current_club": "Manchester City FC",
+        "position": "Striker",
+        "birth_year": 2000,
+        "preferred_foot": "Left",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg"
+    },
+    {
+        "player_id": "LM10",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "current_club": "Inter Miami CF",
+        "position": "Forward",
+        "birth_year": 1987,
+        "preferred_foot": "Left",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Lionel_Messi_White_House_2026_%283x4_cropped%29.jpg"
+    },
+    {
+        "player_id": "CR7",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "current_club": "Al-Nassr FC",
+        "position": "Striker",
+        "birth_year": 1985,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/President_Donald_Trump_meets_with_Cristiano_Ronaldo_in_the_Oval_Office_%2854933344262%29_%28cropped_and_rotated%29.jpg"
+    },
+    {
+        "player_id": "HK9",
+        "name": "Harry Kane",
+        "nationality": "England",
+        "current_club": "FC Bayern Munich",
+        "position": "Striker",
+        "birth_year": 1993,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Harry_Kane_on_October_10%2C_2023.jpg"
+    },
+    {
+        "player_id": "KDB17",
+        "name": "Kevin De Bruyne",
+        "nationality": "Belgium",
+        "current_club": "Manchester City FC",
+        "position": "Attacking Midfielder",
+        "birth_year": 1991,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/500px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "MO11",
+        "name": "Mohamed Salah",
+        "nationality": "Egypt",
+        "current_club": "Liverpool FC",
+        "position": "Right Winger",
+        "birth_year": 1992,
+        "preferred_foot": "Left",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Mohamed_Salah_2018.jpg/500px-Mohamed_Salah_2018.jpg"
+    },
+    {
+        "player_id": "FK7",
+        "name": "Khvicha Kvaratskhelia",
+        "nationality": "Georgia",
+        "current_club": "SSC Napoli",
+        "position": "Left Winger",
+        "birth_year": 2001,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Kvaratskhelia_asse_psg_2425.png/500px-Kvaratskhelia_asse_psg_2425.png"
+    },
+    {
+        "player_id": "R16",
+        "name": "Rodri",
+        "nationality": "Spain",
+        "current_club": "Manchester City FC",
+        "position": "Defensive Midfielder",
+        "birth_year": 1996,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/RODRI_-_SWE_vs_ESP_-_UEFA_EURO_2020_QUALIFIERS_-_2019.10.15_%28cropped%29.jpg/500px-RODRI_-_SWE_vs_ESP_-_UEFA_EURO_2020_QUALIFIERS_-_2019.10.15_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "FM10",
+        "name": "Florian Wirtz",
+        "nationality": "Germany",
+        "current_club": "Bayer 04 Leverkusen",
+        "position": "Attacking Midfielder",
+        "birth_year": 2003,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Florian_Wirtz%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29_%28cropped%29.jpg/500px-Florian_Wirtz%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "JM42",
+        "name": "Jamal Musiala",
+        "nationality": "Germany",
+        "current_club": "FC Bayern Munich",
+        "position": "Attacking Midfielder",
+        "birth_year": 2003,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Jamal_Musiala_2022_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "LM10_RM",
+        "name": "Luka Modrić",
+        "nationality": "Croatia",
+        "current_club": "Real Madrid CF",
+        "position": "Central Midfielder",
+        "birth_year": 1985,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Ofrenda_de_la_Liga_y_la_Champions-57-L.Mill%C3%A1n_%2852109310843%29_%28Luka_Modri%C4%87%29.jpg/500px-Ofrenda_de_la_Liga_y_la_Champions-57-L.Mill%C3%A1n_%2852109310843%29_%28Luka_Modri%C4%87%29.jpg"
+    },
+    {
+        "player_id": "AR8",
+        "name": "Antoine Griezmann",
+        "nationality": "France",
+        "current_club": "Atlético de Madrid",
+        "position": "Second Striker",
+        "birth_year": 1991,
+        "preferred_foot": "Left",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/FRA-ARG_%2810%29_%28cropped%29.jpg/500px-FRA-ARG_%2810%29_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "RL9",
+        "name": "Robert Lewandowski",
+        "nationality": "Poland",
+        "current_club": "FC Barcelona",
+        "position": "Striker",
+        "birth_year": 1988,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/2019147183134_2019-05-27_Fussball_1.FC_Kaiserslautern_vs_FC_Bayern_M%C3%BCnchen_-_Sven_-_1D_X_MK_II_-_0228_-_B70I8527_%28cropped%29.jpg/500px-2019147183134_2019-05-27_Fussball_1.FC_Kaiserslautern_vs_FC_Bayern_M%C3%BCnchen_-_Sven_-_1D_X_MK_II_-_0228_-_B70I8527_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "BS7",
+        "name": "Bukayo Saka",
+        "nationality": "England",
+        "current_club": "Arsenal FC",
+        "position": "Right Winger",
+        "birth_year": 2001,
+        "preferred_foot": "Left",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Bukayo_Saka.jpg"
+    },
+    {
+        "player_id": "MO8",
+        "name": "Martin Ødegaard",
+        "nationality": "Norway",
+        "current_club": "Arsenal FC",
+        "position": "Attacking Midfielder",
+        "birth_year": 1998,
+        "preferred_foot": "Left",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Martin_Odegaard_Morocco_v_Norway_7_June_2026-56.jpg/500px-Martin_Odegaard_Morocco_v_Norway_7_June_2026-56.jpg"
+    },
+    {
+        "player_id": "BR8",
+        "name": "Bruno Fernandes",
+        "nationality": "Portugal",
+        "current_club": "Manchester United FC",
+        "position": "Attacking Midfielder",
+        "birth_year": 1994,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Bruno_Fernandes_USMNT_v_Portugal_Mar_31_2026-27_%28cropped%29.jpg/500px-Bruno_Fernandes_USMNT_v_Portugal_Mar_31_2026-27_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "LH7",
+        "name": "Son Heung-min",
+        "nationality": "South Korea",
+        "current_club": "Tottenham Hotspur FC",
+        "position": "Left Winger",
+        "birth_year": 1992,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/BFA_2023_-2_Heung-Min_Son_%28cropped%29.jpg/500px-BFA_2023_-2_Heung-Min_Son_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "TL10",
+        "name": "Teun Koopmeiners",
+        "nationality": "Netherlands",
+        "current_club": "Juventus FC",
+        "position": "Attacking Midfielder",
+        "birth_year": 1998,
+        "preferred_foot": "Left",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Teun_Koopmeiners_Manchester_United_v_Atalanta_BC%2C_20_October_2021_%2812%29_%28cropped%29.jpg/500px-Teun_Koopmeiners_Manchester_United_v_Atalanta_BC%2C_20_October_2021_%2812%29_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "G10",
+        "name": "Jack Grealish",
+        "nationality": "England",
+        "current_club": "Manchester City FC",
+        "position": "Left Winger",
+        "birth_year": 1995,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/ManCity20240722-017_%28cropped%29.jpg/500px-ManCity20240722-017_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "AR10",
+        "name": "Rafael Leão",
+        "nationality": "Portugal",
+        "current_club": "AC Milan",
+        "position": "Left Winger",
+        "birth_year": 1999,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/RafaelLe%C3%A3oPortugal23.jpg"
+    },
+    {
+        "player_id": "VD4",
+        "name": "Virgil van Dijk",
+        "nationality": "Netherlands",
+        "current_club": "Liverpool FC",
+        "position": "Centre-Back",
+        "birth_year": 1991,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/20160604_AUT_NED_8876_%28cropped%29.jpg/500px-20160604_AUT_NED_8876_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "LM10_SL",
+        "name": "Lautaro Martínez",
+        "nationality": "Argentina",
+        "current_club": "Inter Milan",
+        "position": "Striker",
+        "birth_year": 1997,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Lautaro_Martinez_ARGENTINA_VS_VENEZUELA_2017.jpg/500px-Lautaro_Martinez_ARGENTINA_VS_VENEZUELA_2017.jpg"
+    },
+    {
+        "player_id": "VOS9",
+        "name": "Victor Osimhen",
+        "nationality": "Nigeria",
+        "current_club": "Galatasaray SK",
+        "position": "Striker",
+        "birth_year": 1998,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Victor-osimhen-nigeria-2024-3-4.jpg/500px-Victor-osimhen-nigeria-2024-3-4.jpg"
+    },
+    {
+        "player_id": "GVR4",
+        "name": "Joško Gvardiol",
+        "nationality": "Croatia",
+        "current_club": "Manchester City FC",
+        "position": "Left-Back",
+        "birth_year": 2002,
+        "preferred_foot": "Left",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2611_%28Jo%C5%A1ko_Gvardiol%29.jpg/500px-2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2611_%28Jo%C5%A1ko_Gvardiol%29.jpg"
+    },
+    {
+        "player_id": "DR4",
+        "name": "Declan Rice",
+        "nationality": "England",
+        "current_club": "Arsenal FC",
+        "position": "Defensive Midfielder",
+        "birth_year": 1999,
+        "preferred_foot": "Right",
+        "photo_url": "hhttps://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Declan_Rice_-_53248276328_%28cropped%29.jpg/500px-Declan_Rice_-_53248276328_%28cropped%29.jpg"
+    },
+    {
+        "player_id": " Valverde15",
+        "name": "Federico Valverde",
+        "nationality": "Uruguay",
+        "current_club": "Real Madrid CF",
+        "position": "Central Midfielder",
+        "birth_year": 1998,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Federico_Valverde_2021_%28cropped%29.jpg/500px-Federico_Valverde_2021_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "BS20",
+        "name": "Bernardo Silva",
+        "nationality": "Portugal",
+        "current_club": "Real Madrid CF",
+        "position": "Central Midfielder",
+        "birth_year": 1994,
+        "preferred_foot": "Left",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Bernardo_Silva_%28Isto_%C3%89_Gozar_Com_Quem_Trabalha%2C_2024%29.png/500px-Bernardo_Silva_%28Isto_%C3%89_Gozar_Com_Quem_Trabalha%2C_2024%29.png"
+    },
+    {
+        "player_id": "RD3",
+        "name": "Rúben Dias",
+        "nationality": "Portugal",
+        "current_club": "Manchester City FC",
+        "position": "Centre-Back",
+        "birth_year": 1997,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Portugal_national_football_team_0866_%28R%C3%BAben_Dias%29.jpg"
+    },
+    {
+        "player_id": "AR22",
+        "name": "Antonio Rüdiger",
+        "nationality": "Germany",
+        "current_club": "Real Madrid CF",
+        "position": "Centre-Back",
+        "birth_year": 1993,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/20180602_FIFA_Friendly_Match_Austria_vs._Germany_Antonio_R%C3%BCdiger_850_0711.jpg/500px-20180602_FIFA_Friendly_Match_Austria_vs._Germany_Antonio_R%C3%BCdiger_850_0711.jpg"
+    },
+    {
+        "player_id": "AB1",
+        "name": "Alisson Becker",
+        "nationality": "Brazil",
+        "current_club": "Liverpool FC",
+        "position": "Goalkeeper",
+        "birth_year": 1992,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_850_1625.jpg/500px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_850_1625.jpg"
+    },
+    {
+        "player_id": "TC1",
+        "name": "Thibaut Courtois",
+        "nationality": "Belgium",
+        "current_club": "Real Madrid CF",
+        "position": "Goalkeeper",
+        "birth_year": 1992,
+        "preferred_foot": "Left",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Beau_Lowette_%26_Thibaut_Courtois_%28cropped%29.jpg/500px-Beau_Lowette_%26_Thibaut_Courtois_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "CP20",
+        "name": "Cole Palmer",
+        "nationality": "England",
+        "current_club": "Chelsea FC",
+        "position": "Attacking Midfielder",
+        "birth_year": 2002,
+        "preferred_foot": "Left",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Cole_Palmer_2025_FIFA_Club_World_Cup_Final.jpg"
+    },
+    {
+        "player_id": "NW17",
+        "name": "Nico Williams",
+        "nationality": "Spain",
+        "current_club": "Athletic Club",
+        "position": "Left Winger",
+        "birth_year": 2002,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/ATHLETIC-OSASUNA_SEMIFINAL._MAIDER_GOIKOETXEA_%28168%29_%28cropped%29.jpg/500px-ATHLETIC-OSASUNA_SEMIFINAL._MAIDER_GOIKOETXEA_%28168%29_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "DO10",
+        "name": "Dani Olmo",
+        "nationality": "Spain",
+        "current_club": "FC Barcelona",
+        "position": "Attacking Midfielder",
+        "birth_year": 1998,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Dani_Olmo_2022.jpg/500px-Dani_Olmo_2022.jpg"
+    },
+    {
+        "player_id": "WS2",
+        "name": "William Saliba",
+        "nationality": "France",
+        "current_club": "Arsenal FC",
+        "position": "Centre-Back",
+        "birth_year": 2001,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Lens_-_Marseille_%2822-01-2022%29_15.jpg/500px-Lens_-_Marseille_%2822-01-2022%29_15.jpg"
+    },
+    {
+        "player_id": "AM10",
+        "name": "Alexis Mac Allister",
+        "nationality": "Argentina",
+        "current_club": "Liverpool FC",
+        "position": "Central Midfielder",
+        "birth_year": 1998,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Alexis_Mac_Allister_WC_2022.jpg/500px-Alexis_Mac_Allister_WC_2022.jpg"
+    },
+    {
+        "player_id": "JA19",
+        "name": "Julián Álvarez",
+        "nationality": "Argentina",
+        "current_club": "Atlético de Madrid",
+        "position": "Forward",
+        "birth_year": 2000,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Argentina_national_football_team_-_2_-_2022_%28Juli%C3%A1n_%C3%81lvarez%29.jpg"
+    },
+    {
+        "player_id": "TH19",
+        "name": "Theo Hernández",
+        "nationality": "France",
+        "current_club": "AC Milan",
+        "position": "Left-Back",
+        "birth_year": 1997,
+        "preferred_foot": "Left",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/FC_Salzburg_vs._AC_Mailand_%28UEFA_Championsleague_2022-09-06%29_Th%C3%A9o_Hernandez.jpg/500px-FC_Salzburg_vs._AC_Mailand_%28UEFA_Championsleague_2022-09-06%29_Th%C3%A9o_Hernandez.jpg"
+    },
+    {
+        "player_id": "NB23",
+        "name": "Nicolò Barella",
+        "nationality": "Italy",
+        "current_club": "Inter Milan",
+        "position": "Central Midfielder",
+        "birth_year": 1997,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Nicol%C3%B2_Barella_in_2021_%28cropped_2%29.jpg/500px-Nicol%C3%B2_Barella_in_2021_%28cropped_2%29.jpg"
+    },
+    {
+        "player_id": "HC20",
+        "name": "Hakan Çalhanoğlu",
+        "nationality": "Turkey",
+        "current_club": "Inter Milan",
+        "position": "Defensive Midfielder",
+        "birth_year": 1994,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/AUT_vs._TUR_2016-03-29_%28342%29.jpg/500px-AUT_vs._TUR_2016-03-29_%28342%29.jpg"
+    },
+    {
+        "player_id": "GX34",
+        "name": "Granit Xhaka",
+        "nationality": "Switzerland",
+        "current_club": "Bayer 04 Leverkusen",
+        "position": "Central Midfielder",
+        "birth_year": 1992,
+        "preferred_foot": "Left",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Granit_Xhaka_%28cropped%29.jpg/500px-Granit_Xhaka_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "JF30",
+        "name": "Jeremie Frimpong",
+        "nationality": "Netherlands",
+        "current_club": "Bayer 04 Leverkusen",
+        "position": "Right-Back",
+        "birth_year": 2000,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Jeremie_Frimpong_04012026_%283%29_%28cropped%29.jpg/500px-Jeremie_Frimpong_04012026_%283%29_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "OD10",
+        "name": "Ousmane Dembélé",
+        "nationality": "France",
+        "current_club": "Paris Saint-Germain FC",
+        "position": "Right Winger",
+        "birth_year": 1997,
+        "preferred_foot": "Both",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ousmane_Demb%C3%A9l%C3%A9_2018_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "AH2",
+        "name": "Achraf Hakimi",
+        "nationality": "Morocco",
+        "current_club": "Paris Saint-Germain FC",
+        "position": "Right-Back",
+        "birth_year": 1998,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Achraf_Hakimi_Morocco_v_Norway_7_June_2026-32.jpg/500px-Achraf_Hakimi_Morocco_v_Norway_7_June_2026-32.jpg"
+    },
+    {
+        "player_id": "AI14",
+        "name": "Alexander Isak",
+        "nationality": "Sweden",
+        "current_club": "Newcastle United FC",
+        "position": "Striker",
+        "birth_year": 1999,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Sweden_-_Greece21_%28cropped%29.jpg/500px-Sweden_-_Greece21_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "NJ11",
+        "name": "Neymar Junior",
+        "nationality": "Brazil",
+        "current_club": "Santos FC",
+        "position": "Left Winger",
+        "birth_year": 1992,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Neymar_Jr._with_Al_Hilal%2C_3_October_2023_-_03_%28cropped%29.jpg"
+    },
+    {
+        "player_id": "RG11",
+        "name": "Rodrygo Goes",
+        "nationality": "Brazil",
+        "current_club": "Real Madrid CF",
+        "position": "Right Winger",
+        "birth_year": 2001,
+        "preferred_foot": "Right",
+        "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Rodrygo_2023_%28cropped%29.jpg/500px-Rodrygo_2023_%28cropped%29.jpg"
+    }
+]

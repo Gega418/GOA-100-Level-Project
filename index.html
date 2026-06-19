@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FIFA</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="body">
+      <header>
+        <nav id="nav">
+          <div id="logo">FIFA</div>
+
+          <div class="hamburger" id="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+
+          <div class="nav-menu">
+            <ul>
+              <li><a href="./index.html" id="home">Home</a></li>
+              <li><a href="./teams/teams.html">Teams</a></li>
+              <li><a href="./leagues/leagues.html">Leagues</a></li>
+              <li><a href="./players/players.html">Players</a></li>
+              <li><a href="./news/news.html">News</a></li>
+            </ul>
+
+            <div id="nav-buttons">
+              <button class="login-btn"><a href="./login/login.html">Login</a></button>
+              <button class="register-btn"><a href="./register/register.html">Register</a></button>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section id="hero">
+          <div id="hero-content">
+            <h1>Football Statistics & Player Database</h1>
+            <p>
+              Explore player statistics, club information, transfers and the
+              latest football news from around the world.
+            </p>
+
+            <div id="hero-buttons">
+              <button id="first-btn"><a href="./players/players.html">Explore Players</a></button>
+              <button class="secondary-btn"><a href="./teams/teams.html">Top Teams</a></button>
+            </div>
+          </div>
+        </section>
+
+        <section id="featured-teams">
+          <h2>Featured Teams</h2>
+
+          <div id="teams-grid">
+            <div class="team-card">
+              <img src="./src/images/Real_Madrid_CF.svg" alt="" />
+              <h3>Real Madrid</h3>
+              <p>La Liga</p>
+            </div>
+
+            <div class="team-card">
+              <img src="./src/images/Liverpool_FC.svg" alt="" />
+              <h3>Liverpool</h3>
+              <p>Premier League</p>
+            </div>
+
+            <div class="team-card">
+              <img src="./src/images/FC_Barcelona_(crest).svg" alt="" />
+              <h3>Barcelona</h3>
+              <p>La Liga</p>
+            </div>
+
+            <div class="team-card">
+              <img src="./src/images/Manchester_City_FC_badge.svg" alt="" />
+              <h3>Manchester City</h3>
+              <p>Premier League</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="stats">
+          <div class="stat-card">
+            <h2>250K+</h2>
+            <p>Players</p>
+          </div>
+
+          <div class="stat-card">
+            <h2>15K+</h2>
+            <p>Matches</p>
+          </div>
+
+          <div class="stat-card">
+            <h2>300+</h2>
+            <p>Clubs</p>
+          </div>
+
+          <div class="stat-card">
+            <h2>50+</h2>
+            <p>Competitions</p>
+          </div>
+        </section>
+
+        <section id="leagues">
+          <h2>Popular Leagues</h2>
+
+          <div id="league-cards">
+            <a href="https://www.premierleague.com/en" target="_blank">
+              <div class="league">
+                <img src="./src/images/premierleague.webp" alt="" />
+                <h3>Premier League</h3>
+                <p>England</p>
+              </div>
+            </a>
+            
+            <a href="https://www.laliga.com/en-GB" target="_blank">
+              <div class="league">
+                <img src="./src/images/laliga.webp" alt="" />
+                <h3>La Liga</h3>
+                <p>Spain</p>
+              </div>
+            </a>
+            
+            <a href="https://en.legaseriea.it/serie-a" target="_blank">
+              <div class="league">
+                <img src="./src/images/seriea.webp" alt="" />
+                <h3>Serie A</h3>
+                <p>Italy</p>
+              </div>
+            </a>
+            
+            <a href="https://www.bundesliga.com/en/bundesligahttps://www.bundesliga.com/en/bundesliga" target="_blank">
+              <div class="league">
+                <img src="./src/images/bundesliga.webp" alt="" />
+                <h3>Bundesliga</h3>
+                <p>Germany</p>
+              </div>
+            </a>
+            
+          </div>
+        </section>
+
+        <section id="players">
+          <h2>Top Players</h2>
+
+          <div id="players-grid">
+            <div class="player-card">
+              <img src="./src/images/mbape.webp" alt="" />
+              <h3>Kylian Mbappe</h3>
+              <span>Forward</span>
+            </div>
+
+            <div class="player-card">
+              <img src="./src/images/bellingham.webp" alt="" />
+              <h3>Jude Bellingham</h3>
+              <span>Midfielder</span>
+            </div>
+
+            <div class="player-card">
+              <img src="./src/images/haaland.webp" alt="" />
+              <h3>Erling Haaland</h3>
+              <span>Striker</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="matches">
+          <h2>Upcoming Matches</h2>
+
+          <div id="matches-grid">
+            <div class="match-card">
+              <span>Real Madrid</span>
+              <strong>VS</strong>
+              <span>Barcelona</span>
+            </div>
+
+            <div class="match-card">
+              <span>Liverpool</span>
+              <strong>VS</strong>
+              <span>Arsenal</span>
+            </div>
+
+            <div class="match-card">
+              <span>Manchester City</span>
+              <strong>VS</strong>
+              <span>Bayern Munich</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="transfers">
+          <h2>Latest Transfers</h2>
+
+          <div id="transfer-grid">
+            <div class="transfer-card">
+              <img src="./src/images/gordon.webp" alt="" />
+              <h3>Anthony Gordon</h3>
+              <p>Newcastle → Barcelona</p>
+            </div>
+
+            <div class="transfer-card">
+              <img src="./src/images/silva.webp" alt="" />
+              <h3>Bernando Silva</h3>
+              <p>Manchester City → Real Madrid</p>
+            </div>
+
+            <div class="transfer-card">
+              <img src="./src/images/dumfireswebp.webp" alt="" />
+              <h3>Denzel Dumfries</h3>
+              <p>Inter → Real Madrid</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="news">
+          <h2>Latest News</h2>
+          
+         
+          <div id="news-grid">
+            <a href="https://www.fifa.com/en/tournaments/mens/worldcup?ysclid=mqcnhme6q2287093989" target="_blank">
+              <div class="news-card">
+                <h3>World Cup Update</h3>
+                <p>Latest updates from World's biggest football competition.</p>
+              </div>
+            </a>
+            
+
+            <a href="https://www.transfermarkt.com/?baca=" target="_blank">
+              <div class="news-card">
+                <h3>Transfer Market News</h3>
+                <p>Biggest transfers and rumours from top leagues.</p>
+              </div>
+            </a>
+            <a href="https://en.wikipedia.org/wiki/List_of_top_international_men%27s_football_goalscorers_by_country?ysclid=mqcnmbjxyu807497385" target="_blank">
+              <div class="news-card">
+                <h3>Top Scorers Ranking</h3>
+                <p>Updated goal scoring charts across Europe.</p>
+              </div>
+            </a>
+            
+          </div>
+        </section>
+      </main>
+      <footer>
+        <div class="footer-column">
+          <h3>FootballStats</h3>
+          <p>The ultimate football statistics platform.</p>
+        </div>
+
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <a href="./index.html">Home</a>
+          <a href="./teams/teams.html">Teams</a>
+          <a href="./leagues/leagues.html">Leagues</a>
+          <a href="./players/players.html">Players</a>
+          <a href="./news/news.html">News</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Follow Us</h4>
+          <a href="https://www.facebook.com/fifa" target="_blank">Facebook</a>
+          <a href="https://www.instagram.com/fifa/" target="_blank">Instagram</a>
+          <a href="https://x.com/FIFAcom" target="_blank">Twitter</a>
+        </div>
+      </footer>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
